@@ -1,0 +1,1 @@
+Flushing the Redis cache resolved 100% of stale-data alerts by converting them into database timeouts, which belong to a different team.
